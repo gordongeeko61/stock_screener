@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T02:58:24Z",
+  "generated_at_utc": "2026-12-09T00:04:19Z",
   "latest_market_date": "2026-12-07",
   "source": "Nifty Indices official data where reachable; otherwise Yahoo Finance index history (ATH = highest close in available history)",
   "scoring_method": "Cross-sectional percentile composite: 1M 10%, 3M 20%, 6M volatility-adjusted 25%, 12M volatility-adjusted 25%, trend 15%, RSI 5%.",
